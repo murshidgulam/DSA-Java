@@ -1,3 +1,7 @@
+/* Q: Take a number as input and check whether it is prime, composite,
+   or neither prime nor composite.
+   Example: num = 7 -> prime; num = 8 -> composite; num = 1 -> neither */
+
 package ifElse;
 import java.util.Scanner;
 public class checkPrimeComposite {  

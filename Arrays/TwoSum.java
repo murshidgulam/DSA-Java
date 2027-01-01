@@ -1,3 +1,7 @@
+/* Q: Given an array and a target sum, check whether any two elements
+   of the array add up to the target.
+   Example: arr = [2, 7, 11, 15], target = 9 -> Output: Two Sum Found */
+
 package Arrays;
 
 import java.util.Scanner;

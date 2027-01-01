@@ -1,3 +1,7 @@
+/* Q: Write a method with int return type that prints a message and
+   returns a value, then use the returned value in main.
+   Example: murshid() returns 5 -> Output: My name is Murshid, then 10 */
+
 package Methods;
 
 public class ReturnType {

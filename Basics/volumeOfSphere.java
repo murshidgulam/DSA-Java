@@ -1,3 +1,7 @@
+/* Q: Find the volume of a sphere with radius 3 using
+   volume = (4/3) * 3.14 * r * r * r.
+   Example: radius = 3 -> Output: Volume of Sphere = 113.04 */
+
 package Basics;
 
 public class volumeOfSphere {

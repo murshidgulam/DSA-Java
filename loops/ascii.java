@@ -1,3 +1,7 @@
+/* Q: Print all lowercase alphabets from a to z along with their
+   ASCII values using a loop.
+   Example: Output: a 97, b 98, ... z 122 */
+
 package loops;
 
 public class ascii {

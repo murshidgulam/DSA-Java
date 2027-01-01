@@ -1,3 +1,7 @@
+/* Q: Take n and r as input and calculate nCr and nPr using a
+   factorial method.
+   Example: n = 5, r = 2 -> Output: nCr : 10, nPr : 20 */
+
 /*
 nCr= n!/(r!*(n-r)!) 
 nPr = n!/(n-r)! */

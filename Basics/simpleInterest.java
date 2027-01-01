@@ -1,3 +1,7 @@
+/* Q: Take principal, rate and time as input and calculate the simple
+   interest and maturity amount.
+   Example: principal = 1000, rate = 10, time = 2 -> Simple Interest: 200.0, Maturity Amount: 1200.0 */
+
 package Basics;
 import java.util.Scanner;
 

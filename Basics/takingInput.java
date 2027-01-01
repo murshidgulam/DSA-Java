@@ -1,3 +1,7 @@
+/* Q: Take the radius of a circle as input and print its circumference
+   using circumference = 2 * 3.14 * radius.
+   Example: radius = 5 -> Output: Circumference = 31.4 */
+
 package Basics;
 
 import java.util.Scanner;

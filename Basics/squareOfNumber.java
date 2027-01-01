@@ -1,3 +1,6 @@
+/* Q: Take a number as input and print its square.
+   Example: num = 5 -> Output: Square of 5.0 is 25.0 */
+
 package Basics;
 import java.util.Scanner;
 

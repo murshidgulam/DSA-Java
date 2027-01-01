@@ -1,3 +1,6 @@
+/* Q: Print all elements of an array using a for-each loop.
+   Example: arr = {3, 7, 5, 9, 1} -> Output: 3 7 5 9 1 */
+
 package Arrays;
 
 public class forEach {

@@ -1,3 +1,6 @@
+/* Q: Print numbers from 1 to 10 using a for loop.
+   Example: Output: 1 2 3 ... 10, each on a new line */
+
 package loops;
 
 public class printingIntegers {

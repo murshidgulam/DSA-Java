@@ -1,3 +1,6 @@
+/* Q: Use built-in Math methods: sqrt, cbrt, PI, abs, floor, ceil,
+   min, max, pow, round and random, and print their results. */
+
 package Methods;
 
 public class BuiltIn {

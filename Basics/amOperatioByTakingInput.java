@@ -1,3 +1,7 @@
+/* Q: Take two numbers as input and print their sum, difference,
+   product, quotient and remainder.
+   Example: num1 = 10, num2 = 4 -> Output: 14.0, 6.0, 40.0, 2.5, 2.0 */
+
 package Basics;
 
 import java.util.Scanner;

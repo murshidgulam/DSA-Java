@@ -1,3 +1,6 @@
+/* Q: Given an array, print all the negative elements.
+   Example: arr = [3, -2, 5, -7, 1] -> Output: -2 -7 */
+
 package Arrays;
 import java.util.Scanner;
 public class NegativeElemOfArray {

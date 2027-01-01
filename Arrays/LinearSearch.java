@@ -1,3 +1,7 @@
+/* Q: Given an array and a target value, check using linear search
+   whether the target is present in the array.
+   Example: arr = [4, 2, 7, 1], target = 7 -> Output: Target Found */
+
 package Arrays;
 
 import java.util.Scanner;

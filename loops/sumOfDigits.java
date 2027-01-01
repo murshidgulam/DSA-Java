@@ -1,3 +1,6 @@
+/* Q: Take a number as input and find the sum of its digits.
+   Example: num = 1234 -> Output: Sum of the digits = 10 */
+
 package loops;
 import java.util.Scanner;
 public class sumOfDigits {

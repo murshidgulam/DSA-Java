@@ -1,3 +1,6 @@
+/* Q: Take a number as input and print its reverse.
+   Example: num = 1234 -> Output: Reverse of the number = 4321 */
+
 package loops;
 
 import java.util.Scanner;

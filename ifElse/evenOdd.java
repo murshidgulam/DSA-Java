@@ -1,3 +1,6 @@
+/* Q: Take a number as input and check whether it is even or odd.
+   Example: num = 4 -> Output: Even; num = 5 -> Output: Odd */
+
 package ifElse;
 import java.util.Scanner;
 public class evenOdd {

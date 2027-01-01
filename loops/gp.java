@@ -1,3 +1,7 @@
+/* Q: Take the first term, common ratio and number of terms as input
+   and print the geometric progression (GP).
+   Example: a = 2, r = 3, n = 4 -> Output: 2 6 18 54 */
+
 package loops;
 
 import java.util.Scanner;

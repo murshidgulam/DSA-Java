@@ -1,3 +1,7 @@
+/* Q: Perform arithmetic operations (+, -, *, /, %) on two numbers,
+   first with int values and then with double values.
+   Example: a = 10, b = 4 -> Sum: 14, Difference: 6, Product: 40, Quotient: 2, Remainder: 2 */
+
 package Basics;
 
 public class arithmeticOperations {

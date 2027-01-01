@@ -1,3 +1,5 @@
+/* Q: Print the following star rectangle pattern for rows = 5 and columns = 10: */
+
 /*
 * * * * * * * * * * 
 * * * * * * * * * * 

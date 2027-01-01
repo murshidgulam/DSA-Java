@@ -1,3 +1,7 @@
+/* Q: Take cost price and selling price as input and calculate the
+   profit or loss along with its percentage.
+   Example: cp = 100, sp = 120 -> Output: profit of 20.0, Profit % = 20.0% */
+
 package ifElse;
 
 import java.util.Scanner;

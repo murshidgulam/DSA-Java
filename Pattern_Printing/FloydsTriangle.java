@@ -1,3 +1,5 @@
+/* Q: Print the following pattern for n = 10: */
+
 /*
 1 
 2 3 

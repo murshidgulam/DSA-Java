@@ -1,3 +1,6 @@
+/* Q: Given an array, print its elements and find the sum of all elements.
+   Example: arr = [1, 2, 3, 4] -> Output: Sum = 10 */
+
 package Arrays;
 
 import java.util.Scanner;

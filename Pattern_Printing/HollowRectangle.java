@@ -1,3 +1,5 @@
+/* Q: Print the following hollow rectangle pattern for rows = 5 and columns = 5: */
+
 /*
 * * * * * 
 *       * 

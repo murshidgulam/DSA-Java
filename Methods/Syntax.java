@@ -1,3 +1,6 @@
+/* Q: Write a simple void method and call it from the main method.
+   Example: Output: Main, then My name is Murshid */
+
 package Methods;
 
 public class Syntax {

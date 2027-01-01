@@ -1,3 +1,6 @@
+/* Q: Print your name 10 times using a for loop.
+   Example: Output: Murshid printed on 10 lines */
+
 package loops;
 
 public class BasicLoop {

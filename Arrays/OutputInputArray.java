@@ -1,3 +1,7 @@
+/* Q: Take array elements as input, print them, and also print
+   double of every element.
+   Example: arr = [1, 2, 3] -> Output: 1 2 3 and 2 4 6 */
+
 package Arrays;
 import java.util.Scanner;
 public class OutputInputArray {

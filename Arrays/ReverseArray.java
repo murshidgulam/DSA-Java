@@ -1,3 +1,6 @@
+/* Q: Given an array, reverse it in place using two pointers and print it.
+   Example: arr = [1, 2, 3, 4, 5] -> Output: 5 4 3 2 1 */
+
 package Arrays;
 
 import java.util.Scanner;

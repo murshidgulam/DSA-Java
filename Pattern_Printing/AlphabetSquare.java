@@ -1,3 +1,5 @@
+/* Q: Print the following pattern for n = 5: */
+
 /* 
 A B C D E
 A B C D E

@@ -1,3 +1,7 @@
+/* Q: Find the total surface area of a cuboid with length 2, breadth 3
+   and height 4 using TSA = 2(lb + bh + lh).
+   Example: l = 2, b = 3, h = 4 -> Output: TSA of cuboid = 52.0 */
+
 package Basics;
 
 public class tsaOfCuboid {

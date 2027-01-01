@@ -1,3 +1,6 @@
+/* Q: Take a number as input and print its multiplication table up to 10.
+   Example: num = 5 -> Output: 5 * 1 = 5, 5 * 2 = 10, ... 5 * 10 = 50 */
+
 package loops;
 
 import java.util.Scanner;

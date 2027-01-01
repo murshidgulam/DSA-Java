@@ -1,3 +1,6 @@
+/* Q: Declare and initialize variables, update their values, and perform
+   arithmetic operations with one variable and with two variables. */
+
 package Basics;
 
 public class variables {

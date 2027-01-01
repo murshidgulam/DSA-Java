@@ -1,3 +1,6 @@
+/* Q: Given an array, find and print the maximum element.
+   Example: arr = [3, 7, 1, 9, 4] -> Output: 9 */
+
 package Arrays;
 
 import java.util.Scanner;
