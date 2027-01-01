@@ -1,6 +1,6 @@
-/* Q: Take the first term, common ratio and number of terms as input
-   and print the geometric progression (each term multiplied by the ratio).
-   Example: a = 2, r = 3, n = 4 -> Output: 2 6 18 54 */
+/* Q: Print an arithmetic progression (AP) given the first term a,
+   common difference d and number of terms n.
+   Example: a = 2, d = 3, n = 5 -> Output: 2 5 8 11 14 */
 
 package loops;
 
@@ -13,18 +13,18 @@ public class ap {
         System.out.print("Enter the first term :- ");
         int a = sc.nextInt(); // first term
 
-        System.out.print("Enter the common ratio :- ");
-        int r = sc.nextInt(); // common ratio
+        System.out.print("Enter the common difference :- ");
+        int d = sc.nextInt(); // common difference
 
         System.out.print("Enter the total number of terms :- ");
         int n = sc.nextInt(); // no. of terms
 
         // for (int i = 1; i <= n; i++) {
         //     System.out.print(a + " ");
-        //     a *= r; // next term = current term(a) * common ratio(r)
+        //     a += d; // next term = current term(a) + common difference(d)
         // }
 
-        for(int i =a; i <= (a*Math.pow(r, n-1)); i*=r){ // nth term = a * r^(n-1) //next term = current term(a) * common ratio(r)
+        for(int i = a; i <= (a + (n-1)*d); i += d){ // nth term = a + (n-1)*d //next term = current term(a) + common difference(d)
             System.out.print(i + " ");
         }
     }
