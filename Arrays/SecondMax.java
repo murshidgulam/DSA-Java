@@ -1,3 +1,6 @@
+/* Q: Given an array, find the maximum and the second maximum element.
+   Example: arr = [3, 7, 1, 9, 4] -> Max: 9, Second Max: 7 */
+
 package Arrays;
 
 import java.util.Scanner;
@@ -17,13 +20,13 @@ public class SecondMax {
         int smax = Integer.MIN_VALUE;
         
         // Calculate max
-        for (int i = 1; i < arr.length; i++) {
+        for (int i = 0; i < arr.length; i++) {
             if (arr[i] > max)
                 max = arr[i];
         }
 
         // Calculate second max
-        for (int i = 1; i < arr.length; i++) {
+        for (int i = 0; i < arr.length; i++) {
             if (arr[i] > smax && arr[i] != max)
                 smax = arr[i];
         }
