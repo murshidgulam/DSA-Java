@@ -19,14 +19,12 @@ public class Segregate0and1 {
         }
 
         int countZeroes = 0;
-        int countOnes = 0;
 
         // Counting no. of 0 and 1
         for (int ele : arr) {
             if (ele == 0)
                 countZeroes++;
-            else
-                countOnes++;
+            
         }
 
         // Segrating 0 and 1
