@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-02T05:09:11.333Z",
+  "updatedAt": "2027-01-02T05:40:55.120Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0001-two-sum/0001-two-sum.java",
           "sha": "bb8c40f5e00b8eca29f15b2049581859403cb5a3",
           "lastSyncedAt": "2027-01-02T05:09:11.333Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "66",
+      "title": "Plus One",
+      "slug": "plus-one",
+      "problemName": "0066-plus-one",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/plus-one/",
+      "folderPath": "LeetCode/0066-plus-one/",
+      "readmePath": "LeetCode/0066-plus-one/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0066-plus-one.java",
+          "path": "LeetCode/0066-plus-one/0066-plus-one.java",
+          "sha": "3f4db51e9025cbb4bfcf2d2ca47e69e70dd52e8b",
+          "lastSyncedAt": "2027-01-02T05:40:55.120Z"
         }
       ]
     }
