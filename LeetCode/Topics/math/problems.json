@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "math",
+    "name": "Math",
+    "tagId": "8"
+  },
+  "updatedAt": "2027-01-02T05:40:55.120Z",
+  "problems": [
+    {
+      "frontendId": "66",
+      "title": "Plus One",
+      "slug": "plus-one",
+      "problemName": "0066-plus-one",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/plus-one/",
+      "folderPath": "LeetCode/0066-plus-one/",
+      "readmePath": "LeetCode/0066-plus-one/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0066-plus-one.java",
+          "path": "LeetCode/0066-plus-one/0066-plus-one.java",
+          "sha": "3f4db51e9025cbb4bfcf2d2ca47e69e70dd52e8b",
+          "lastSyncedAt": "2027-01-02T05:40:55.120Z"
+        }
+      ]
+    }
+  ]
+}
