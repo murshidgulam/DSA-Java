@@ -2,7 +2,7 @@
    and create another array of size 4 using new.
    Example: x = {1, 2, 3, 4, 5, 6} -> prints 1, then after x[0] = 10 prints 10 */
 
-package Arrays;
+package Arrays.Basics;
 
 public class ArrayBasics {
     public static void main(String[] args) {

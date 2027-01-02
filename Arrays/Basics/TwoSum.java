@@ -2,7 +2,7 @@
    of the array add up to the target.
    Example: arr = [2, 7, 11, 15], target = 9 -> Output: Two Sum Found */
 
-package Arrays;
+package Arrays.Basics;
 
 import java.util.Scanner;
 

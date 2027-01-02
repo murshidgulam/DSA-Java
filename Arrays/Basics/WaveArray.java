@@ -2,7 +2,7 @@
    a wave-like array in-place: arr[0] >= arr[1] <= arr[2] >= arr[3] ...
    Example: arr = [1, 2, 3, 4, 5] -> Output: 2 1 4 3 5 */
 
-package Arrays;
+package Arrays.Basics;
 
 import java.util.Scanner;
 

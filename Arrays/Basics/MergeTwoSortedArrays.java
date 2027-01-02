@@ -2,7 +2,7 @@
    Example: arr1 = [1, 3, 5], arr2 = [2, 4, 6]
    -> Output: 1 2 3 4 5 6 */
 
-package Arrays;
+package Arrays.Basics;
 
 import java.util.Scanner;
 

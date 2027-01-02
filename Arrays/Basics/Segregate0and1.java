@@ -2,7 +2,7 @@
    0s to the left side and 1s to the right side, in-place.
    Example: arr = [0, 0, 1, 1, 0] -> Output: 0 0 0 1 1 */
 
-package Arrays;
+package Arrays.Basics;
 
 import java.util.Scanner;;
 

@@ -1,11 +1,11 @@
-/* Q: Given an array, print its elements and find the sum of all elements.
-   Example: arr = [1, 2, 3, 4] -> Output: Sum = 10 */
+/* Q: Given an array, find and print the maximum element.
+   Example: arr = [3, 7, 1, 9, 4] -> Output: 9 */
 
-package Arrays;
+package Arrays.Basics;
 
 import java.util.Scanner;
 
-public class SumOfElemOfArray {
+public class MaximumElementOfArray {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the size of the array: ");
@@ -17,14 +17,12 @@ public class SumOfElemOfArray {
             arr[i] = sc.nextInt();
         }
 
-        int sum = 0;
+        int max = arr[0];
         System.out.print("The elements of array are : ");
-        for (int i = 0; i < n; i++) {
-            System.out.print(arr[i] + ", ");
-            sum+=arr[i];
+        for (int i = 1; i < n; i++) {
+           if(arr[i]>max) 
+            max=arr[i];
         }
-        System.out.print("\nSum of the ements of array is :- " + sum);
+        System.out.print("\nMaximum element of array is :- " + max);
     }
-
-    
 }

@@ -1,7 +1,7 @@
 /* Q: Given an array, rotate it to the left by d steps.
    Example: arr = [1, 2, 3, 4, 5], d = 2 -> Output: 3 4 5 1 2 */
    
-package Arrays;
+package Arrays.Basics;
 
 import java.util.Scanner;
 public class RotateArray {

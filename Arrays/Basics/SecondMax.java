@@ -1,7 +1,7 @@
 /* Q: Given an array, find the maximum and the second maximum element.
    Example: arr = [3, 7, 1, 9, 4] -> Max: 9, Second Max: 7 */
 
-package Arrays;
+package Arrays.Basics;
 
 import java.util.Scanner;
 

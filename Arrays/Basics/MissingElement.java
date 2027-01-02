@@ -2,7 +2,7 @@
  with one number missing, find and return the missing number.
 Example: arr = [1, 2, 3, 5] -> Output: 4 */
 
-package Arrays;
+package Arrays.Basics;
 
 import java.util.Scanner;
 

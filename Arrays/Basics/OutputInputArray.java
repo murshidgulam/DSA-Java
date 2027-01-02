@@ -2,7 +2,7 @@
    double of every element.
    Example: arr = [1, 2, 3] -> Output: 1 2 3 and 2 4 6 */
 
-package Arrays;
+package Arrays.Basics;
 import java.util.Scanner;
 public class OutputInputArray {
 

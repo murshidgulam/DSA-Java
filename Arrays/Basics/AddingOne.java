@@ -3,7 +3,7 @@
    Example: arr = [5, 6, 7, 8] -> Output: 5 6 7 9
    Example: arr = [9, 9, 9] -> Output: 1 0 0 0 */
 
-package Arrays;
+package Arrays.Basics;
 
 import java.util.ArrayList;
 import java.util.Collections;

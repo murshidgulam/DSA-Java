@@ -4,7 +4,7 @@ Example: arr = [0, 0, 1, 1, 0] -> Output: 0 0 0 1 1 */
 
 /* Using Two Pointers */
 
-package Arrays;
+package Arrays.Basics;
 
 import java.util.Scanner;;
 
